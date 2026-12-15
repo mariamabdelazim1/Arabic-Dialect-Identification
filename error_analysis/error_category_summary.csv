@@ -1,0 +1,7 @@
+﻿error_type,count,percentage
+Limited Dialect Cues,6,30.0
+Named Entity and Topic Bias,4,20.0
+Regional Dialect Overlap,4,20.0
+Mixed or Conflicting Dialect Cues,3,15.0
+Poetry and Non-Conversational Text,2,10.0
+Code-Switching,1,5.0
